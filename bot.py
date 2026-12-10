@@ -20,7 +20,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         WELCOME_TEXT,
         reply_markup=reply_markup,
-        disable_web_page_preview=True # Keeps the message clean so the link doesn't make a huge box
+        disable_web_page_preview=True # Keeps the message clean
     )
 
 def main():
